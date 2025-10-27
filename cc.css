@@ -1,0 +1,174 @@
+/* ---------------------------------------------------- */
+/* 1. Variables y Estilos Base */
+/* ---------------------------------------------------- */
+:root {
+    /* Colores base Light Mode */
+    --primary-color: #007bff; /* Azul de Bootstrap */
+    --bg-light: #f8f9fa; /* Fondo muy claro (light) */
+    --text-light: #212529; /* Texto oscuro (dark) */
+    
+    /* Colores base Dark Mode */
+    --bg-dark: #343a40; /* Fondo oscuro (dark) */
+    --text-dark: #f8f9fa; /* Texto claro (light) */
+
+    /* Transición suave para el modo dark/light */
+    --transition-speed: 0.3s;
+}
+
+body {
+    background-color: var(--bg-light);
+    color: var(--text-light);
+    transition: background-color var(--transition-speed), color var(--transition-speed);
+}
+
+/* ---------------------------------------------------- */
+/* 2. Estilos de Modo Oscuro (Dark Mode Overrides) */
+/* ---------------------------------------------------- */
+.dark-mode {
+    background-color: #333333;
+    color:#ffffff;
+    /* Sobreescribe las variables para el cuerpo en modo oscuro */
+    --bg-light: #343a40; /* El fondo claro se vuelve oscuro */
+    --text-light: #f8f9fa; /* El texto oscuro se vuelve claro */
+    
+    /* Aplicar el fondo oscuro de forma explícita */
+    background-color: var(--bg-dark);
+    color: var(--text-dark); /* Usar siempre el texto claro definido */
+}
+#modeToggle{
+    padding: 10px 20px;
+    font-size: 16px;    
+    cursor: pointer;
+    border: none;
+    border-radius: 5px; 
+    transition: var(--bg-dark);
+    background-color: #333333;
+    color: #ffffff;
+}
+.dark-mode #modeToggle{
+    background-color: #ffffff;
+    color: #333333;
+}
+/* Reglas de sobreescritura (Overrides for Bootstrap classes) */
+body.dark .bg-light{ 
+    background: var(--bg-dark) !important; /* Cambia fondos claros a oscuros */
+}
+
+body.dark .text-dark { 
+    color: var(--text-light) !important; /* Cambia texto oscuro a texto claro */
+}
+
+body.dark .navbar {
+    background: var(--bg-dark) !important;
+}
+
+body.dark .navbar-brand,
+body.dark .nav-link {
+    color: var(--text-dark) !important; /* Asegura color claro en navbar */
+}
+
+body.dark .card {
+    background: var(--bg-dark); /* Fondo de tarjetas oscuro */
+    color: var(--text-dark); /* Texto de tarjetas claro */
+    border-color: var(--primary-color) !important; /* Borde primario visible */
+    transition: all var(--transition-speed);
+}
+
+body.dark .btn-outline-light {
+    border-color: var(--text-dark);
+    color: var(--text-dark);
+}
+
+body.dark .btn-outline-light:hover {
+    background-color: var(--primary-color);
+    color: var(--text-dark);
+}
+
+/* Asegura que los iconos sean visibles en modo oscuro */
+body.dark i {
+    color: inherit; /* Heredar el color del texto de la tarjeta/contenedor */
+}
+
+/* Icono de GitHub en modo oscuro (ajuste específico) */
+body.dark .fa-github {
+    color: var(--text-dark) !important;
+}
+
+/* ---------------------------------------------------- */
+/* 3. Animaciones y Estilos de Secciones */
+/* ---------------------------------------------------- */
+
+/* Homepage Hero (Gradient Animated) */
+.hero-gradient {
+    background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+    background-size: 400% 400%;
+    animation: gradientShift 15s infinite ease;
+}
+
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Proyectos Cards */
+.project-card {
+    border: 2px solid var(--primary-color);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    animation: heartbeat 3s infinite alternate ease-in-out;
+}
+
+.project-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175);
+}
+
+@keyframes heartbeat {
+    0% {
+        transform: scale(1);
+    }
+    100% {
+        transform: scale(1.02);
+    }
+}
+
+/* Experiencia Cards */
+.experience-card {
+    border: 1px solid var(--primary-color);
+    transition: box-shadow 0.3s ease;
+}
+
+.experience-card:hover {
+    box-shadow: 0 0 15px rgba(0, 123, 255, 0.4);
+}
+
+/* Ajuste de Navbar Toggle Button en Light Mode */
+.navbar-toggler {
+    border-color: var(--primary-color);
+}
+
+/* ---------------------------------------------------- */
+/* 4. Accesibilidad y Responsividad */
+/* ---------------------------------------------------- */
+
+/* Asegurar focus outline visible */
+*:focus {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+}
+
+/* Estilos de responsividad (media max-768px) */
+@media (max-width: 768px) {
+    .display-3 {
+        font-size: 2.5rem;
+    }
+    .display-5 {
+        font-size: 2rem;
+    }
+}

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio de Elvis Raul, Desarrollador Frontend Junior en React, HTML5, CSS3, y JavaScript. ¡Echa un vistazo a mis proyectos! 🚀">
+    <meta name="keywords" content="Frontend, Desarrollador, React, HTML5, CSS3, JavaScript, Portafolio, Elvis Raul">
+    <meta name="author" content="Elvis Raul">
+    <title>Elvis Raul | Estudiante Universitario</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-mode" data-bs-spy="scroll" data-bs-target="#main-navbar" data-bs-root-margin="0px" data-bs-smooth-scroll="true" tabindex="0">
+
+    <nav id="main-navbar" class="navbar navbar-expand-lg fixed-top bg-light shadow" aria-label="Navegación Principal del Portafolio">
+        <div class="container">
+            <a class="navbar-brand text-primary fw-bold" href="#homepage" aria-label="Ir a la Página de Inicio">Elvis Raul 🚀</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle de Navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#homepage" aria-label="Sección Inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about" aria-label="Sección Sobre Mí">Sobre Mí</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects" aria-label="Sección Proyectos">Proyectos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#experience" aria-label="Sección Experiencia">Experiencia</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact" aria-label="Sección Contacto">Contacto</a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <button id="ModeToggle" aria-label="Toggle Modo Oscuro">
+                            <i class="fas fa-moon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        
+        <section id="homepage" class="d-flex align-items-center justify-content-center vh-100 text-center hero-gradient" aria-label="Sección de Bienvenida e Introducción">
+            <div class="container">
+                <img src="raul.jpeg" alt="Icono de Desarrollador Web" class="img-fluid rounded-circle mb-4 animate__animated animate__fadeInUp" style="width: 200px; height: 200px; animation-duration: 1.5s;">
+                <h1 class="display-3 fw-bold mb-3 animate__animated animate__fadeInUp" style="animation-delay: 0.5s; animation-duration: 1.5s;">Elvis Raul</h1>
+                <p class="lead fw-light animate__animated animate__fadeInUp" style="animation-delay: 1s; animation-duration: 1.5s;">
+                    Estudiante universitario | Menos de 1 Año de experiencia transformando ideas a codigo. 🚀
+                </p>
+            </div>
+        </section>
+
+        <section id="about" class="py-5" aria-label="Sección Sobre Mí y mis Habilidades">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-10 text-center">
+                        <h2 class="display-5 mb-4 text-primary"><i class="fas fa-user me-2"></i> Sobre Mí</h2>
+                        <p class="lead mb-5">
+                            He dedicado mis conocimientos a futuro al desarrollo de software, especializandome en diseño web y aplicaciones, intentando dar lo mejor de mi dia a dia.
+                        </p>
+                    </div>
+                </div>
+                <div class="row text-center mt-4">
+                    <div class="col-md-4 mb-4">
+                        <i class="fas fa-laptop-code fa-3x text-primary mb-3"></i>
+                        <h5 class="fw-bold">PASATIEMPO</h5>
+                        <p>Me gusta escribir código que es fácil de mantener, escalar y probar, siguiendo las mejores prácticas de la industria, intentando mejorar dia a dia.</p>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <i class="fas fa-users fa-3x text-primary mb-3"></i>
+                        <h5 class="fw-bold">Colaboración Efectiva</h5>
+                        <p>Me gusta colaborar con respecto a todo en mi area de trabajo utilizando metodologías Ágiles en base a mis conocimientos.</p>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <i class="fas fa-bullseye fa-3x text-primary mb-3"></i>
+                        <h5 class="fw-bold">Enfoque en Ideas</h5>
+                        <p>Me gusta Diseñar e implementar ideas que puedan ayudar a realizar un mejor trabajo en general.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="featurette-divider">
+        
+        <section id="projects" class="py-5 bg-light" aria-label="Sección de Proyectos Destacados">
+            <div class="container">
+                <h2 class="display-5 mb-5 text-center text-primary"><i class="fas fa-project-diagram me-2"></i> Proyectos Destacados</h2>
+                <div class="row row-cols-1 row-cols-md-3 g-4">
+                    
+                    <div class="col">
+                        <div class="card h-100 project-card" aria-labelledby="project-title-1">
+                            <img src="https://www.tucanit.com/wp-content/uploads/2021/10/almadraba.jpg" class="card-img-top" alt="Captura de pantalla de un sitio web de E-commerce">
+                            <div class="card-body">
+                                <h5 id="project-title-1" class="card-title fw-bold">ADJUNTAR</h5>
+                                <p class="card-text"></p>
+                                <a href="#" class="btn btn-primary mt-2" aria-label="Ver Proyecto E-commerce">Ver Proyecto</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100 project-card" aria-labelledby="project-title-2">
+                            <img src="https://www.tucanit.com/wp-content/uploads/2021/10/oficina.jpg" class="card-img-top" alt="Captura de pantalla de un Dashboard de Administración">
+                            <div class="card-body">
+                                <h5 id="project-title-2" class="card-title fw-bold">ADJUNTAR</h5>
+                                <p class="card-text"></p>
+                                <a href="#" class="btn btn-primary mt-2" aria-label="Ver Proyecto Dashboard">Ver Proyecto</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100 project-card" aria-labelledby="project-title-3">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMIjzhc7m8zFXXhW09E_ZnBNVNRCAwdKZHAQ&s" class="card-img-top" alt="Captura de pantalla de una App Móvil">
+                            <div class="card-body">
+                                <h5 id="project-title-3" class="card-title fw-bold">ADJUNTAR</h5>
+                                <p class="card-text"></p>
+                                <a href="#" class="btn btn-primary mt-2" aria-label="Ver Proyecto App Móvil">Ver Proyecto</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <hr class="featurette-divider">
+
+        <section id="experience" class="py-5" aria-label="Sección de Experiencia Laboral">
+            <div class="container">
+                <h2 class="display-5 mb-5 text-center text-primary"><i class="fas fa-briefcase me-2"></i> Experiencia Laboral</h2>
+                <div class="row row-cols-1 row-cols-md-3 g-4">
+                    
+                    <div class="col">
+                        <div class="card h-100 experience-card p-4">
+                            <i class="fas fa-building fa-3x text-primary mb-3"></i>
+                            <h5 class="card-title fw-bold">SALUD SIGLO XXI</h5>
+                            <p class="text-muted">FEBRERO 2023 - Presente</p>
+                            <p class="card-text">ENCARGADO DE FACTURACION EN UN CENTRO DE SALUD.</p>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100 experience-card p-4">
+                            <i class="fas fa-building fa-3x text-primary mb-3"></i>
+                            <h5 class="card-title fw-bold">ADJUNTAR</h5>
+                            <p class="text-muted">tiempo</p>
+                            <p class="card-text"></p>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100 experience-card p-4">
+                            <i class="fas fa-building fa-3x text-primary mb-3"></i>
+                            <h5 class="card-title fw-bold">ADJUNTAR</h5>
+                            <p class="text-muted">tiempo</p>
+                            <p class="card-text"></p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <hr class="featurette-divider">
+
+        <section id="contact" class="py-5 bg-light" aria-label="Sección de Formulario de Contacto y Redes Sociales">
+            <div class="container">
+                <h2 class="display-5 mb-5 text-center text-primary"><i class="fas fa-envelope me-2"></i> Contáctame</h2>
+                <div class="row justify-content-center">
+                    <div class="col-lg-6">
+                        <form id="contact-form" novalidate>
+                            <div class="mb-3">
+                                <label for="inputName" class="form-label">Nombre</label>
+                                <input type="text" class="form-control" id="inputName" required aria-required="true" aria-label="Tu nombre completo">
+                                <div class="invalid-feedback">Por favor, ingresa tu nombre.</div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="inputEmail" class="form-label">Correo Electrónico</label>
+                                <input type="email" class="form-control" id="inputEmail" required aria-required="true" aria-label="Tu dirección de correo electrónico">
+                                <div class="invalid-feedback">Por favor, ingresa un correo electrónico válido.</div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="inputMessage" class="form-label">Mensaje</label>
+                                <textarea class="form-control" id="inputMessage" rows="5" required aria-required="true" aria-label="Tu mensaje"></textarea>
+                                <div class="invalid-feedback">Por favor, escribe un mensaje.</div>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">Enviar Mensaje</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="row mt-5 text-center">
+                    <div class="col">
+                        <h5 class="mb-4 fw-bold">Conéctate en Redes</h5>
+                        <a href="#" class="me-4" aria-label="Perfil de LinkedIn"><i class="fab fa-linkedin fa-2x text-primary"></i></a>
+                        <a href="#" class="me-4" aria-label="Perfil de GitHub"><i class="fab fa-github fa-2x text-dark"></i></a>
+                        <a href="#" class="me-4" aria-label="Perfil de Twitter"><i class="fab fa-twitter fa-2x text-info"></i></a>
+                        <a href="#" aria-label="Perfil de Instagram"><i class="fab fa-instagram fa-2x text-danger"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    
+    <footer class="bg-dark text-white py-4" aria-label="Pie de página">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2025 Elvis Raul. Desarrollado con <i class="fas fa-heart text-danger"></i> y con mucho cafe <i class="fas fa-campfire    "></i>. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    
+    <script src="script.js"></script>
+</body>
+</html>
